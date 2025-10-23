@@ -1,0 +1,151 @@
+/* Dark Mode Styles */
+body.dark-mode {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+}
+
+body.dark-mode .navbar-inner {
+  background-color: #2d2d2d;
+  background-image: none;
+  border-color: #404040;
+}
+
+body.dark-mode .navbar .brand,
+body.dark-mode .navbar .nav > li > a {
+  color: #e0e0e0;
+  text-shadow: none;
+}
+
+body.dark-mode .navbar .nav > li > a:hover,
+body.dark-mode .navbar .nav > li > a:focus {
+  color: #ffffff;
+  background-color: #404040;
+}
+
+body.dark-mode .navbar .nav > .active > a,
+body.dark-mode .navbar .nav > .active > a:hover,
+body.dark-mode .navbar .nav > .active > a:focus {
+  color: #ffffff;
+  background-color: #404040;
+}
+
+body.dark-mode .container {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+}
+
+body.dark-mode h1, 
+body.dark-mode h2, 
+body.dark-mode h3, 
+body.dark-mode h4, 
+body.dark-mode h5, 
+body.dark-mode h6 {
+  color: #f0f0f0;
+}
+
+body.dark-mode p {
+  color: #d0d0d0;
+}
+
+body.dark-mode a {
+  color: #6ba3ff;
+}
+
+body.dark-mode a:hover {
+  color: #8bb8ff;
+}
+
+body.dark-mode .btn {
+  background-color: #3d3d3d;
+  color: #e0e0e0;
+  border-color: #555555;
+  text-shadow: none;
+}
+
+body.dark-mode .btn:hover {
+  background-color: #4d4d4d;
+  color: #ffffff;
+}
+
+body.dark-mode .btn-primary {
+  background-color: #0066cc;
+  border-color: #0052a3;
+}
+
+body.dark-mode .btn-primary:hover {
+  background-color: #0077ee;
+}
+
+body.dark-mode .btn-success {
+  background-color: #28a745;
+  border-color: #1e7e34;
+}
+
+body.dark-mode .btn-success:hover {
+  background-color: #32c252;
+}
+
+body.dark-mode .btn-danger {
+  background-color: #dc3545;
+  border-color: #bd2130;
+}
+
+body.dark-mode .btn-danger:hover {
+  background-color: #e04555;
+}
+
+body.dark-mode .well {
+  background-color: #2d2d2d;
+  border-color: #404040;
+}
+
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+  background-color: #2d2d2d;
+  color: #e0e0e0;
+  border-color: #555555;
+}
+
+body.dark-mode input:focus,
+body.dark-mode textarea:focus,
+body.dark-mode select:focus {
+  border-color: #6ba3ff;
+  background-color: #353535;
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  padding: 10px 15px;
+  background-color: #f5f5f5;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background-color: #e0e0e0;
+  transform: scale(1.05);
+}
+
+body.dark-mode .theme-toggle {
+  background-color: #3d3d3d;
+  border-color: #555555;
+  color: #e0e0e0;
+}
+
+body.dark-mode .theme-toggle:hover {
+  background-color: #4d4d4d;
+}
+
+.theme-toggle-icon {
+  font-size: 18px;
+  margin-right: 5px;
+}
+
