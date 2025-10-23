@@ -3,4 +3,4 @@
 *backup*
 *.pyc
 *#*
-*IMG_*
+*IMG_*.fabric-context/
